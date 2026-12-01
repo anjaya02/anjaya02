@@ -49,7 +49,7 @@ class AnjayaInduwara:
 ```
   .--.      anjaya02@github
  |o_o |     ────────────────
- |:_/ |     os    ~ dev v2026.11
+ |:_/ |     os    ~ dev v2026.12
  //  \ \    up    ~ 24yrs
 (|    | )   sh    ~ py/ts/java
 /'\_  _/`\  de    ~ vscode
@@ -57,7 +57,7 @@ class AnjayaInduwara:
             term  ~ wt
  ┌────────┐ role  ~ dev@sltmobitel
  │  grind │ task  ~ reputify.lk
- │  ship  │ cpu   ~ 1d streak
+ │  ship  │ cpu   ~ 0d streak
  │  build │ mem   ~ coffee-fueled
  └────────┘ gpu   ~ gpt4o+hf
 ```
