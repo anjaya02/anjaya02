@@ -49,7 +49,7 @@ class AnjayaInduwara:
 ```
   .--.      anjaya02@github
  |o_o |     ────────────────
- |:_/ |     os    ~ dev v2026.12
+ |:_/ |     os    ~ dev v2027.1
  //  \ \    up    ~ 24yrs
 (|    | )   sh    ~ py/ts/java
 /'\_  _/`\  de    ~ vscode
@@ -204,7 +204,7 @@ class AnjayaInduwara:
 > *"The best way to predict the future is to build it."*
 
 <!-- FOOTER START -->
-<sub>Colombo, Sri Lanka · <a href="https://github.com/anjaya02">anjaya02</a> · 2026</sub>
+<sub>Colombo, Sri Lanka · <a href="https://github.com/anjaya02">anjaya02</a> · 2027</sub>
 <!-- FOOTER END -->
 <br/><br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=21c55d&height=80&section=footer&fontSize=0" width="100%"/>

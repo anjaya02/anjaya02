@@ -66,7 +66,7 @@
   <svg x="18" y="78" width="14" height="14" viewBox="0 0 16 16" class="icon">
     <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
   </svg>
-  <text x="38" y="89" class="stat-label">Total Commits (2026)</text>
+  <text x="38" y="89" class="stat-label">Total Commits (2027)</text>
   <text x="200" y="89" class="stat-value">200</text>
 
   <svg x="18" y="100" width="14" height="14" viewBox="0 0 16 16" class="icon">
@@ -117,6 +117,6 @@
   <rect x="320" y="176" width="3" height="6" rx="3" fill="#00B4AB"/>
 
   <line x1="15" y1="195" x2="480" y2="195" stroke="#21262d" stroke-width="1"/>
-  <text x="15" y="206" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="9" fill="#3d444d">github.com/anjaya02 · 2026</text>
+  <text x="15" y="206" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="9" fill="#3d444d">github.com/anjaya02 · 2027</text>
   <text x="480" y="206" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="9" fill="#21c55d" opacity="0.7">⬡ reputify.lk</text>
 </svg>
